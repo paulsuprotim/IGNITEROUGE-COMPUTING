@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Orbitron", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-rogue-black: #1A1A1A;
+  --color-rogue-deep: #0D0D0D;
+  --color-rogue-blue: #00BFFF;
+  --color-rogue-orange: #FF4500;
+  --color-rogue-gray: #2D2D2D;
+  --color-sun-yellow: #FFF700;
+  --color-sun-orange: #FF8000;
+  --color-pure-red: #FF0000;
+}
+
+@layer base {
+  body {
+    @apply bg-rogue-deep text-white font-sans selection:bg-sun-orange selection:text-rogue-black;
+  }
+}
+
+@layer utilities {
+  .animate-burn-sun {
+    animation: burn-sun 3s infinite alternate;
+    will-change: text-shadow;
+  }
+  .animate-burn-red {
+    animation: burn-red 2s infinite alternate;
+    will-change: filter, opacity;
+  }
+  
+  @keyframes burn-sun {
+    0% {
+      text-shadow: 0 0 4px #FFF700, 0 0 10px #FF8000;
+    }
+    100% {
+      text-shadow: 0 0 10px #FFF700, 0 0 25px #FF8000, 0 0 40px #FF4500;
+    }
+  }
+
+  @keyframes burn-red {
+    0% {
+      opacity: 0.8;
+      filter: brightness(1);
+    }
+    100% {
+      opacity: 1;
+      filter: brightness(1.2);
+    }
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 8px rgba(0, 191, 255, 0.4);
+  }
+  .text-glow-orange {
+    text-shadow: 0 0 10px rgba(255, 69, 0, 0.5), 0 0 20px rgba(255, 69, 0, 0.3);
+  }
+  .text-glow-sun {
+    text-shadow: 0 0 10px rgba(255, 247, 0, 0.5), 0 0 20px rgba(255, 128, 0, 0.3);
+  }
+  .border-glow-sun {
+    box-shadow: 0 0 15px rgba(255, 128, 0, 0.3);
+  }
+  .border-glow-blue {
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+  }
+  .glitch-border {
+    position: relative;
+  }
+  .glitch-border::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    background: linear-gradient(45deg, var(--color-rogue-blue), transparent, var(--color-rogue-orange));
+    z-index: -1;
+    @apply rounded-lg opacity-50;
+  }
+}

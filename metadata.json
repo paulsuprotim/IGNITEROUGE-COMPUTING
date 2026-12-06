@@ -1,0 +1,6 @@
+{
+  "name": "IGNITEROGUE COMPUTING",
+  "description": "Born in India. Built for the underground. Building India's first gaming laptop brand featuring liquid-cooled arsenals: KAVIX 15, DRAKX 16, and ZORVEX 17.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
