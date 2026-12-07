@@ -1,38 +1,34 @@
 <div align="center">
 
-# ⚡ IGNITEROUGE COMPUTING
+<!-- Animated typing banner -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=38&duration=2600&pause=900&color=FFF700&center=true&vCenter=true&width=900&height=70&lines=IGNITEROUGE+COMPUTING;IGNITE.+ROGUE.+CONQUER.;ENGINEERED+FOR+INDIA" alt="IGNITEROUGE Computing animated title" />
 
 ### Born in India. Built for the underground.
 
 **A cinematic React experience for India's next-generation gaming laptop brand.**
 
-[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-EXPLORE_THE_ARsenal-FB541B?style=for-the-badge)](https://paulsuprotim.github.io/IGNITEROUGE-COMPUTING/)
-[![License](https://img.shields.io/badge/LICENSE-Apache--2.0-FFF700?style=for-the-badge&logo=opensourceinitiative&logoColor=111111)](LICENSE)
-[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/REACT_19-61DAFB?style=for-the-badge&logo=react&logoColor=111111)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Live Demo](https://img.shields.io/badge/⚡_LIVE_DEMO-ENTER_THE_ARSENAL-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://paulsuprotim.github.io/IGNITEROUGE-COMPUTING/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111111)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=95&section=header&color=0:18181B,100:FFF700&fontAlignY=60&animation=twinkling" width="100%" alt="Animated header divider" />
 
 </div>
 
----
+## ⚡ Mission Brief
 
-## <img src="public/aagat-15.png" width="28" /> Mission Brief
+**IGNITEROUGE Computing** is a high-impact laptop showcase and configurator built around a cinematic, tactical visual identity. Explore the lineup, compare hardware, customize upgrades, and calculate live pricing in INR.
 
-IGNITEROUGE is a high-impact brand showcase and laptop configurator. It blends tactical visual design, animated storytelling, boot audio, and a responsive product experience for a fictional Indian gaming-laptop lineup.
+> `13 components` · `Motion-driven interface` · `Boot audio` · `Live configurator`
 
-<details open>
-<summary><b>🔥 EXPLORE THE EXPERIENCE</b></summary>
+<div align="center">
 
-| Area | What happens |
-|---|---|
-| **Boot sequence** | A branded splash screen introduces the arsenal with a cinematic ignition effect. |
-| **Scroll experience** | Progress indicators, atmospheric glows, motion effects, and parallax-style sections create depth. |
-| **Laptop lineup** | Browse KAVIX 15, DRAKX 16, and ZORVEX 17. |
-| **Configurator** | Select RAM, storage, warranty, and RGB presets before calculating a live estimated total. |
-| **Brand story** | Discover the product vision and the engineering philosophy behind IGNITEROUGE. |
-| **Audio** | Boot sounds and visual feedback enhance the interactive hardware theme. |
+| 🎮 Boot Sequence | 🖥️ Product Showcase | 🔧 Live Configurator | 🌡️ India-ready Thinking |
+|:---:|:---:|:---:|:---:|
+| Cinematic splash screen | Animated laptop lineup | RAM, storage & warranty | Design inspired by local conditions |
 
-</details>
+</div>
 
 ---
 
@@ -44,42 +40,36 @@ IGNITEROUGE is a high-impact brand showcase and laptop configurator. It blends t
 
 <img src="src/assets/images/kavix_15_1796105156885.jpg" width="100%" alt="KAVIX 15" />
 
-### KAVIX 15
+### ⚡ KAVIX 15
 **Core Tactical** · **₹74,990**
 
-15.6-inch FHD 144Hz
-
-RTX 4050 · Core i7 H-series
-
-16GB DDR5 · Dual-fan cooling
+`15.6&quot; FHD 144Hz`  
+`RTX 4050` · `Core i7 H-series`  
+`16GB DDR5` · `Dual-fan cooling`
 
 </td>
 <td width="33%" align="center">
 
 <img src="src/assets/images/drakx_16_1796105156514.jpg" width="100%" alt="DRAKX 16" />
 
-### DRAKX 16
+### 🔥 DRAKX 16
 **High-Caliber** · **₹1,20,000**
 
-16-inch QHD 240Hz
-
-RTX 5070 · Core i9 HX-series
-
-32GB DDR5 · Vapor chamber
+`16&quot; QHD 240Hz`  
+`RTX 5070` · `Core i9 HX-series`  
+`32GB DDR5` · `Vapor chamber`
 
 </td>
 <td width="33%" align="center">
 
 <img src="src/assets/images/zorvex_17_1796105157461.jpg" width="100%" alt="ZORVEX 17" />
 
-### ZORVEX 17
+### 🌀 ZORVEX 17
 **Flagship Apex** · **₹2,00,000+**
 
-17-inch Mini-LED 360Hz
-
-RTX 5090 · Core Ultra 9 HX
-
-64GB DDR5 · Liquid cooling
+`17&quot; Mini-LED 360Hz`  
+`RTX 5090` · `Core Ultra 9 HX`  
+`64GB DDR5` · `Liquid cooling`
 
 </td>
 </tr>
@@ -87,37 +77,45 @@ RTX 5090 · Core Ultra 9 HX
 
 ---
 
-## 🎮 Feature Arsenal
+## 🧬 Feature Matrix
 
-- **Interactive configurator** — RAM, storage, warranty, and visual preset controls
-- **Animated React interface** — Powered by `motion/react`
-- **Responsive product storytelling** — Desktop-first, mobile-ready layouts
-- **Branded splash sequence** — Cinematic opening state
-- **Ambient visual system** — Glow fields, grain, and solar-orange accents
-- **Audio boot experience** — Generated and packaged boot audio assets
-- **Live INR estimates** — Instant configuration totals
-- **Back-to-top navigation** — Smooth return to the command view
-- **Scroll progress feedback** — Fixed tactical progress bar
+| Feature | Details |
+|---|---|
+| 🎬 **Boot experience** | Branded splash sequence with ignition audio |
+| 🧲 **Smooth motion** | Spring transitions and scroll-driven effects with Motion |
+| ⚙️ **Configurator** | RAM, storage, warranty and RGB preset selection |
+| 💰 **Live estimates** | Instant INR total calculation for every configuration |
+| 📊 **Scroll telemetry** | Fixed progress indicator tracks page position |
+| 🌌 **Atmospheric UI** | Solar glows, grain, watermarks and amber highlights |
+| 🎨 **Four RGB moods** | Solar Flame, Cyber Cyan, Crimson Dawn and Stealth Obsidian |
+| 📱 **Responsive layout** | Desktop-first presentation with mobile support |
+| ⬆️ **Back-to-top** | Quick return navigation for long-form browsing |
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Technology Stack
 
-| Technology | Purpose |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express&theme=dark" alt="Technology icons" />
+
+</div>
+
+| Technology | Role |
 |---|---|
 | **React 19** | Component-based interface |
 | **TypeScript** | Typed application logic |
-| **Vite** | Development server and production build |
-| **Tailwind CSS 4** | Utility-first visual styling |
-| **Motion** | Animation and spring transitions |
+| **Vite** | Fast development and production builds |
+| **Tailwind CSS 4** | Utility-first styling system |
+| **Motion** | Animations and spring transitions |
 | **Lucide React** | Interface iconography |
 | **Express** | Server-side tooling support |
-| **Google Gen AI SDK** | AI capability integration |
+| **Google Gen AI SDK** | Optional AI integration |
 | **Web Audio API** | Boot and ignition sound behavior |
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Launch Sequence
 
 ### Prerequisites
 
@@ -133,9 +131,9 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open **http://localhost:3000**.
 
-### Available scripts
+### Command Deck
 
 | Command | Action |
 |---|---|
@@ -145,25 +143,23 @@ Open `http://localhost:3000`.
 | `npm run lint` | Run TypeScript type checking |
 | `npm run clean` | Remove the `dist` directory |
 
-### Environment variables
+### Environment Setup
 
-Review `.env.example`, then create a local `.env` file for any API credentials used by your build.
+Review `.env.example`, then create a local `.env` if the application uses API credentials.
 
-> Do not commit real API keys or private environment values.
+> **Security first:** never commit real API keys or private environment values.
 
 ---
 
-## 🗂️ Project Map
+## 🗺️ Project Map
 
 ```text
 IGNITEROUGE-COMPUTING/
-├── public/
-│   ├── *.jpg / *.png       # Laptop and public brand imagery
-│   └── *.mp3 / *.wav       # Boot and ignition audio
+├── public/                 # Brand imagery and audio assets
 ├── src/
-│   ├── assets/images/      # Imported product renders
-│   ├── components/         # React UI sections and configurator
-│   ├── data/models.ts      # Laptop data, specs, and upgrades
+│   ├── assets/images/      # Laptop renders
+│   ├── components/         # UI, configurator and sections
+│   ├── data/models.ts      # Products, specs and upgrades
 │   ├── utils/audio.ts      # Audio initialization
 │   ├── App.tsx             # Application composition
 │   ├── main.tsx            # React entry point
@@ -177,62 +173,73 @@ IGNITEROUGE-COMPUTING/
 ---
 
 <details>
-<summary><b>🛠️ Customization Guide</b></summary>
+<summary><b>🔧 Customize the Arsenal</b></summary>
 
 ### Change laptop specifications
 
-Edit `src/data/models.ts`. The `LAPTOP_MODELS` array contains names, base prices, specs, images, RAM upgrades, storage upgrades, and warranty options.
+Edit `src/data/models.ts`. The `LAPTOP_MODELS` array contains names, prices, displays, processors, GPUs, cooling systems and upgrade options.
 
 ### Change the brand palette
 
-Update the theme variables and utility classes in `src/index.css`, `tailwind` configuration, or component classes.
+Update `src/index.css` and the Tailwind utility classes used by components.
 
 ### Replace product imagery
 
-Add an image to `src/assets/images/`, then update the model's `image` import in `src/data/models.ts`.
+Add a new image to `src/assets/images/`, then update the matching model import in `src/data/models.ts`.
 
-### Update audio
+### Update boot audio
 
-Replace assets in `public/` and adjust initialization behavior in `src/utils/audio.ts` or `generate-audio.js`.
+Replace assets in `public/` and adjust `src/utils/audio.ts` or `generate-audio.js`.
 
 </details>
 
 ---
 
-## 🔒 AI Configuration
+## 🤝 Contribute
 
-The project includes Google Gen AI dependencies and server-side Gemini capability metadata. Keep any API credentials on the server side and never expose private keys in browser code.
+1. Fork the repository.
+2. Create a feature branch:
+   ```bash
+   git checkout -b feature/your-feature
+   ```
+3. Commit the change:
+   ```bash
+   git commit -m "Add your feature"
+   ```
+4. Push the branch and open a Pull Request.
+
+Keep interface changes responsive, accessible and consistent with the existing solar-red visual identity.
 
 ---
 
-## 🤝 Contributing
+## 📊 Repository Pulse
 
-Contributions are welcome.
+<div align="center">
 
-1. Fork the repository
-2. Create a branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulsuprotim&layout=compact&theme=vision-friendly-dark&hide_border=true&langs_count=4" alt="Most used languages" />
 
-Please keep UI changes responsive and avoid committing local environment files.
+</div>
+
+| Language | Share |
+|---|---:|
+| TypeScript | 96.1% |
+| JavaScript | 2.2% |
+| CSS | 1.1% |
+| HTML | 0.6% |
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **Apache-2.0 License**. See the source license headers and repository settings for details.
-
----
+This project is released under the **Apache-2.0 License**. See the repository's license information before redistribution or commercial use.
 
 <div align="center">
 
-**IGNITEROUGE COMPUTING**
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2200&pause=1000&color=FFF700&center=true&vCenter=true&width=700&height=45&lines=IGNITEROUGE+COMPUTING;IGNITE.+ROGUE.+CONQUER." alt="Animated footer signature" />
 
-<sub>IGNITE · ROGUE · CONQUER</sub>
-
-<a href="https://github.com/paulsuprotim/IGNITEROUGE-COMPUTING">View Repository</a>
-·
+<a href="https://github.com/paulsuprotim/IGNITEROUGE-COMPUTING">View Repository</a> ·
 <a href="https://github.com/paulsuprotim/IGNITEROUGE-COMPUTING/issues">Report an Issue</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:FFF700,100:18181B" width="100%" alt="Animated footer divider" />
 
 </div>
